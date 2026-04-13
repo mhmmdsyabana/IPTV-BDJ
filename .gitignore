@@ -1,0 +1,9 @@
+/vendor/
+/data/*.db
+/data/google-service-account.json
+/app/google-service-account.json
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
